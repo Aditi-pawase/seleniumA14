@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="DDT.ReadFromExcel"/>
+      <class name="DDT.DataProviderExample"/>
+      <class name="demo.DemoTestNG"/>
+      <class name="DDT.DWSLoginDDT"/>
+      <class name="DDT.DataProviderAndDDT"/>
+      <class name="task1.TestCase1"/>
+      <class name="taskDDT.Task1"/>
+      <class name="task1.TestCase2"/>
+      <class name="taskDDT.Task2"/>
+      <class name="taskDDT.Task3"/>
+      <class name="taskDDT.Task4"/>
+      <class name="DDT.DataProviderAndDDT2Dynamic"/>
+      <class name="taskDDT.Task5"/>
+      <class name="DDT.ReadProperties"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
